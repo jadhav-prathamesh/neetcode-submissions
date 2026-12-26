@@ -1,118 +1,88 @@
 <div align="center">
-  <h1>🏆 NeetCode Problem Solutions</h1>
-  <p><strong>Curated Data Structures & Algorithms mastery — synced from NeetCode.io</strong></p>
 
-  <p>
-    <a href="#-solved-problems"><strong>Solved Problems</strong></a> •
-    <a href="#-repository-structure"><strong>Structure</strong></a> •
-    <a href="#-quick-links"><strong>Quick Links</strong></a>
-  </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:38bdf8&height=170&section=header&text=NeetCode%20Submissions&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Auto-Synced%20Python%20DSA%20Solutions%20%C2%B7%2012%20Problems%20%C2%B7%2018%20Submissions&descSize=14&descColor=e0f2fe&descAlignY=63" width="100%" alt="NeetCode Submissions Banner"/>
 
-  <p>
-    <img src="https://img.shields.io/badge/solutions-18%2B-brightgreen" alt="Solutions">
-    <img src="https://img.shields.io/badge/language-Python-blue" alt="Python">
-    <img src="https://img.shields.io/badge/license-Apache%202.0-green" alt="Apache 2.0">
-    <img src="https://img.shields.io/badge/status-auto--synced-orange" alt="Auto-synced">
-  </p>
+<br/>
+
+[![CI](https://github.com/jadhav-prathamesh/neetcode-submissions/actions/workflows/ci.yml/badge.svg?style=for-the-badge)](https://github.com/jadhav-prathamesh/neetcode-submissions/actions/workflows/ci.yml)
+[![Problems](https://img.shields.io/badge/unique%20problems-12-38bdf8?style=for-the-badge&logo=python&logoColor=white)](#solved-problems)
+[![Submissions](https://img.shields.io/badge/submissions-18-10b981?style=for-the-badge)](Data%20Structures%20%26%20Algorithms/)
+[![Explore the diagram](https://img.shields.io/badge/Explore%20the%20diagram-GitDiagram-6d28d9?style=for-the-badge&logo=mermaid&logoColor=white)](https://gitdiagram.com/jadhav-prathamesh/neetcode-submissions)
+[![License](https://img.shields.io/badge/License-Apache%202.0-f59e0b?style=for-the-badge)](LICENSE)
+
+<br/>
+
+**Accepted Python solutions auto-synced from [NeetCode.io](https://neetcode.io), covering core interview patterns in arrays, hashing, two pointers, sliding window, linked lists, and binary trees.**
+
 </div>
 
 ---
 
-## 📖 About
+## 🗺️ Topic Map
 
-This repository is automatically populated with my accepted problem submissions from [NeetCode.io](https://neetcode.io) — a coding interview preparation platform featuring curated problems and video solutions.
+```mermaid
+flowchart LR
+    classDef root fill:#1d4ed8,stroke:#93c5fd,color:#ffffff,stroke-width:2px
+    classDef topic fill:#0f766e,stroke:#5eead4,color:#ffffff,stroke-width:1.5px
 
-The **GitHub Sync** feature ensures every solution I submit on NeetCode is automatically pushed here, keeping my problem-solving portfolio always up to date.
+    DSA["Data Structures &amp;<br/>Algorithms (12)"]:::root
+    AH["Arrays &amp; Hashing<br/>(5 problems)"]:::topic
+    TP["Two Pointers &amp;<br/>Sliding Window (2)"]:::topic
+    LL["Linked Lists<br/>(3 problems)"]:::topic
+    TR["Binary Trees<br/>(2 problems)"]:::topic
 
----
-
-## 📊 Solved Problems
-
-### Data Structures & Algorithms
-
-| # | Problem | Solutions | Difficulty |
-|---|---------|-----------|------------|
-| 1 | 🔄 **Two Integer Sum** | [`submission-0.py`](Data%20Structures%20%26%20Algorithms/two-integer-sum/submission-0.py), [`submission-1.py`](Data%20Structures%20%26%20Algorithms/two-integer-sum/submission-1.py) | Medium |
-| 2 | 🔍 **Duplicate Integer** | [`submission-0.py`](Data%20Structures%20%26%20Algorithms/duplicate-integer/submission-0.py), [`submission-2.py`](Data%20Structures%20%26%20Algorithms/duplicate-integer/submission-2.py), [`submission-3.py`](Data%20Structures%20%26%20Algorithms/duplicate-integer/submission-3.py), [`submission-4.py`](Data%20Structures%20%26%20Algorithms/duplicate-integer/submission-4.py) | Easy |
-| 3 | 🔎 **Is Anagram** | [`submission-0.py`](Data%20Structures%20%26%20Algorithms/is-anagram/submission-0.py), [`submission-1.py`](Data%20Structures%20%26%20Algorithms/is-anagram/submission-1.py) | Easy |
-| 4 | 📃 **Top K Elements in List** | [`submission-0.py`](Data%20Structures%20%26%20Algorithms/top-k-elements-in-list/submission-0.py) | Medium |
-| 5 | 💰 **Buy and Sell Crypto** | [`submission-0.py`](Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/submission-0.py) | Easy |
-| 6 | 🌀 **Anagram Groups** | [`submission-0.py`](Data%20Structures%20%26%20Algorithms/anagram-groups/submission-0.py) | Medium |
-| 7 | 🔁 **Is Palindrome** | [`submission-0.py`](Data%20Structures%20%26%20Algorithms/is-palindrome/submission-0.py) | Easy |
-| 8 | 🔗 **Linked List Cycle Detection** | [`submission-0.py`](Data%20Structures%20%26%20Algorithms/linked-list-cycle-detection/submission-0.py) | Easy |
-| 9 | ⛓️ **Merge Two Sorted Linked Lists** | [`submission-0.py`](Data%20Structures%20%26%20Algorithms/merge-two-sorted-linked-lists/submission-0.py) | Easy |
-| 10 | 🌳 **Depth of Binary Tree** | [`submission-0.py`](Data%20Structures%20%26%20Algorithms/depth-of-binary-tree/submission-0.py) | Easy |
-| 11 | ⚖️ **Binary Tree Diameter** | [`submission-0.py`](Data%20Structures%20%26%20Algorithms/binary-tree-diameter/submission-0.py) | Easy |
-| 12 | 🔄 **Find Duplicate Integer** | [`submission-0.py`](Data%20Structures%20%26%20Algorithms/find-duplicate-integer/submission-0.py), [`submission-1.py`](Data%20Structures%20%26%20Algorithms/find-duplicate-integer/submission-1.py) | Medium |
-
----
-
-## 🗂️ Repository Structure
-
-```
-<topic-folder>/
-  <problem-id>/
-    submission-0.<ext>   ← first / primary submission
-    submission-1.<ext>   ← optimized / alternate solution
-    ...
-```
-
-**Example:**
-```
-Data Structures & Algorithms/
-├── two-integer-sum/
-│   ├── submission-0.py
-│   └── submission-1.py
-├── duplicate-integer/
-│   ├── submission-0.py
-│   ├── submission-2.py
-│   ├── submission-3.py
-│   └── submission-4.py
-└── ...
+    DSA --> AH
+    DSA --> TP
+    DSA --> LL
+    DSA --> TR
 ```
 
 ---
 
-## 🔗 Quick Links
+## Solved Problems
 
-| Resource | Link |
-|----------|------|
-| 🌐 **NeetCode.io** | [https://neetcode.io](https://neetcode.io) |
-| 👤 **My Profile** | [neetcode.io/profile/github](https://neetcode.io/profile/github) |
-| 📘 **Sync Settings** | [neetcode.io/profile/github](https://neetcode.io/profile/github) |
-| 🐛 **Issues** | [GitHub Issues](https://github.com/jadhav-prathamesh/neetcode-submissions/issues) |
+| # | Problem | Pattern | Submissions |
+| :-: | :--- | :--- | :---: |
+| 1 | [`duplicate-integer`](Data%20Structures%20%26%20Algorithms/duplicate-integer/) | Arrays & Hashing | `4` |
+| 2 | [`is-anagram`](Data%20Structures%20%26%20Algorithms/is-anagram/) | Arrays & Hashing | `2` |
+| 3 | [`two-integer-sum`](Data%20Structures%20%26%20Algorithms/two-integer-sum/) | Arrays & Hashing | `2` |
+| 4 | [`anagram-groups`](Data%20Structures%20%26%20Algorithms/anagram-groups/) | Arrays & Hashing | `1` |
+| 5 | [`top-k-elements-in-list`](Data%20Structures%20%26%20Algorithms/top-k-elements-in-list/) | Arrays & Hashing | `1` |
+| 6 | [`is-palindrome`](Data%20Structures%20%26%20Algorithms/is-palindrome/) | Two Pointers | `1` |
+| 7 | [`buy-and-sell-crypto`](Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto/) | Sliding Window | `1` |
+| 8 | [`find-duplicate-integer`](Data%20Structures%20%26%20Algorithms/find-duplicate-integer/) | Linked List / Cycle | `2` |
+| 9 | [`linked-list-cycle-detection`](Data%20Structures%20%26%20Algorithms/linked-list-cycle-detection/) | Linked List | `1` |
+| 10 | [`merge-two-sorted-linked-lists`](Data%20Structures%20%26%20Algorithms/merge-two-sorted-linked-lists/) | Linked List | `1` |
+| 11 | [`depth-of-binary-tree`](Data%20Structures%20%26%20Algorithms/depth-of-binary-tree/) | Binary Trees | `1` |
+| 12 | [`binary-tree-diameter`](Data%20Structures%20%26%20Algorithms/binary-tree-diameter/) | Binary Trees | `1` |
 
----
-
-## 🛠️ How GitHub Sync Works
-
-1. **Connect** your GitHub account on [neetcode.io/profile/github](https://neetcode.io/profile/github)
-2. **Auto-commit** — every accepted submission is pushed automatically
-3. **Bulk Sync** — push all past solutions at once from settings
-4. **Manual sync** — sync or remove individual submissions from any problem page
-
-### Supported Languages
-
-| Language | Extension |
-|----------|-----------|
-| Python | `.py` |
-| JavaScript | `.js` |
-| TypeScript | `.ts` |
-| Java | `.java` |
-| C++ | `.cpp` |
-| Go | `.go` |
-| Rust | `.rs` |
-| SQL | `.sql` |
+*Total: **12 unique problems** · **18 Python submission files** (all syntax-checked in CI).*
 
 ---
 
-## 📜 License
+## ⚙️ Quick Start (Syntax Check)
 
-This project is licensed under the **Apache License 2.0** — see [LICENSE](LICENSE) for details.
+```bash
+git clone https://github.com/jadhav-prathamesh/neetcode-submissions.git
+cd neetcode-submissions
+
+python -m compileall -q "Data Structures & Algorithms"
+```
+
+## 🔧 Configuration
+
+No dependencies, API keys, or `.env` files are required. Solutions are synced directly by NeetCode.io's GitHub Sync integration.
+
+## ⚠️ Limitations
+
+- **Practice / archive repository:** Submissions are raw NeetCode `Solution` classes meant to be evaluated on NeetCode.io's judge (no standalone pytest test harness is included; CI runs syntax compilation only).
 
 ---
 
 <div align="center">
-  <sub>Consistent practice → Mastery | Synced from NeetCode.io</sub>
-</div>
 
+Built by [Prathamesh Jadhav](https://github.com/jadhav-prathamesh) · [LinkedIn](https://www.linkedin.com/in/prathmesh--jadhav) · [Apache 2.0 License](LICENSE)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1d4ed8,100:0f172a&height=85&section=footer" width="100%" alt="Footer Wave"/>
+
+</div>
