@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:38bdf8&height=170&section=header&text=NeetCode%20Submissions&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Auto-Synced%20Python%20DSA%20Solutions%20%C2%B7%2012%20Problems%20%C2%B7%2018%20Submissions&descSize=14&descColor=e0f2fe&descAlignY=63" width="100%" alt="NeetCode Submissions Banner"/>
+<img src="assets/banner.svg" width="100%" alt="NeetCode Submissions Banner"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&height=44&lines=12%20Unique%20DSA%20Problems%20%C2%B7%2018%20Python%20Solutions;Arrays%2C%20Hashing%2C%20Two%20Pointers%2C%20Lists%20%26%20Trees;Auto-Synced%20%26%20Syntax-Verified%20in%20CI" alt="NeetCode Submissions Typing Animation"/>
 
 <br/>
 
@@ -83,6 +87,6 @@ No dependencies, API keys, or `.env` files are required. Solutions are synced di
 
 Built by [Prathamesh Jadhav](https://github.com/jadhav-prathamesh) · [LinkedIn](https://www.linkedin.com/in/prathmesh--jadhav) · [Apache 2.0 License](LICENSE)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1d4ed8,100:0f172a&height=85&section=footer" width="100%" alt="Footer Wave"/>
+<sub><em>Pattern-organized DSA practice · syntax-checked in CI.</em></sub>
 
 </div>
